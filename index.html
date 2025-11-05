@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAKN</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/fonts/themify-icons-font/themify-icons/themify-icons.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header đàu trang (bao gồm: Logo, tiêu đề, nút đăng ký, đăng nhập) -->
+    <header class="header">
+        <div class="logo-section">
+            <img src="./assets/img/logo_so_vn.png" alt="Logo VN">
+        </div>
+        <div class="title-section">
+            <h1>HỆ THỐNG PHẢN ÁNH KIẾN NGHỊ <br> KHOA HỌC CÔNG NGHỆ TPHCM</h1>
+        </div>
+        <div class="auth-buttons">
+            <a href="register_2.html"><button class="my-btn">Đăng ký</button></a>
+            <a href="login.html"><button class="my-btn">Đăng nhập</button></a>
+        </div>
+    </header>
+
+    <!-- Thanh navigation (bao gồm: Trang chủ, Giới thiệu, Form phản ánh kiến nghị) -->
+    <div id="nav">
+        <ul id="navi">
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="">Giới thiệu</a></li>
+            <li><a href="FormPAKN.html">Phản ánh kiến nghị</a></li>
+            <li><a href="">Tình hình xử lý</a></li>
+        </ul>
+    </div>
+
+    <!-- kênh thông tin và link gửi phản ánh -->
+    <section class="hero-section" id="home">
+        <div class="floating-particles">
+            <div class="particle" style="width: 10px; height: 10px; left: 10%; animation-delay: 0s;"></div>
+            <div class="particle" style="width: 15px; height: 15px; left: 20%; animation-delay: 2s;"></div>
+            <div class="particle" style="width: 8px; height: 8px; left: 30%; animation-delay: 4s;"></div>
+            <div class="particle" style="width: 12px; height: 12px; left: 50%; animation-delay: 1s;"></div>
+            <div class="particle" style="width: 20px; height: 20px; left: 70%; animation-delay: 3s;"></div>
+            <div class="particle" style="width: 10px; height: 10px; left: 85%; animation-delay: 5s;"></div>
+        </div>
+        <div class="container hero-content text-center text-white">
+            <div class="hero-inner text-center">
+                <h1 class="hero-title mb-4"> KÊNH THÔNG TIN TIẾP NHẬN VÀ XỬ LÝ<br>Ý KIẾN, ĐỀ XUẤT TRONG<br>LĨNH VỰC KHOA HỌC VÀ CÔNG NGHỆ</h1>
+                <p class="lead mb-4">Nền tảng hiện đại kết nối doanh nghiệp với cơ quan quản lý</p>
+                <button class="btn btn-3d btn-lg">Gửi câu hỏi ngay <i class="fas fa-arrow-right ms-2"></i></button>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Số liệu -->
+    <section class="stats-section" id="stats">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="stat-card text-center">
+                        <div class="icon-3d mx-auto mb-3">
+                            <i class="fas fa-list"></i>
+                        </div>
+                        <div class="stat-number">50</div>
+                        <div class="stat-label">Tổng số câu hỏi</div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="stat-card text-center">
+                        <div class="icon-3d mx-auto mb-3">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="stat-number">20</div>
+                        <div class="stat-label">Mới tiếp nhận</div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="stat-card text-center">
+                        <div class="icon-3d mx-auto mb-3">
+                            <i class="fas fa-spinner"></i>
+                        </div>
+                        <div class="stat-number">15</div>
+                        <div class="stat-label">Đang xử lý</div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="stat-card text-center">
+                        <div class="icon-3d mx-auto mb-3">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="stat-number">15</div>
+                        <div class="stat-label">Đã xử lý</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dữ liêu thống kế bằng biểu đồ -->
+    <section class="py-5 mt-5" id="intro">
+            <div class="container">
+                <h2 class="section-title mb-5">Giới thiệu</h2>
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="chart-container">
+                            <h4 class="mb-4">Tỷ lệ xử lý câu hỏi doanh nghiệp</h4>
+                            <canvas id="processingChart"></canvas>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <p class="lead">Kênh thông tin tiếp nhận và xử lý phản ánh, kiến nghị về lĩnh vực Khoa học và Công nghệ được Sở Khoa học và Công nghệ Thành phố Hồ Chí Minh xây dựng và vận hành.</p>
+                        <p>Nhằm cung cấp một kênh kết nối trực tuyến, nhanh chóng, minh bạch giữa người dân, doanh nghiệp, tổ chức KH&CN với các cơ quan quản lý nhà nước trong lĩnh vực KH&CN.</p>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="chart-container">
+                        <h4 class="mb-4">Phòng, đơn vị trả lời câu hỏi</h4>
+                        <canvas id="departmentChart"></canvas>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="chart-container">
+                        <h4 class="mb-4">Tỷ lệ đánh giá của doanh nghiệp</h4>
+                        <canvas id="ratingChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Câu hỏi thường gặp -->
+    <section class="py-5 bg-light" id="services">
+        <div class="container">
+            <h2 class="section-title mb-5">Câu hỏi thường gặp</h2>
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="service-card">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-file-alt text-primary me-3 mt-1" style="font-size: 24px;"></i>
+                            <div>
+                                <h5>Liệu quá trình sắp nhập các đơn vị, tổ chức hoạc địa phương có tạo ra động lực mới cho việc huy động và phản...</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="service-card">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-hand-holding-usd text-success me-3 mt-1" style="font-size: 24px;"></i>
+                            <div>
+                                <h5>Tây Ninh có gói hỗ trợ cho Doanh nghiệp đăng ký thương hiệu ở nước ngoài lên đến 60.000.000 đồng, TP.HCM có chương trình nào...</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="service-card">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-lightbulb text-warning me-3 mt-1" style="font-size: 24px;"></i>
+                            <div>
+                                <h5>Giải pháp - thiết bị công nghệ thông tin ứng dụng cho doanh nghiệp, văn phòng.</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="service-card">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-graduation-cap text-info me-3 mt-1" style="font-size: 24px;"></i>
+                            <div>
+                                <h5>Hướng dẫn trích lập Quỹ khoa học công nghệ.</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+     <footer id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-3">Thông tin liên hệ</h5>
+                    <p><i class="fas fa-map-marker-alt me-2"></i> 244 Điện Biên Phủ, Phường Xuân Hòa, Tp.Hồ Chí Minh</p>
+                    <p><i class="fas fa-phone me-2"></i>(028) 3.9327831</p>
+                    <p><i class="fas fa-envelope me-2"></i>skhcn@tphcm.gov.vn</p>
+                </div>
+
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-3">Liên kết Website</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="footer-link">Cổng thông tin điện tử Thành phố Hồ Chí Minh</a></li>
+                        <li class="mb-2"><a href="#" class="footer-link">Cổng thông tin Sở KH&CN TP.Hồ Chí Minh</a></li>
+                        <li class="mb-2"><a href="#" class="footer-link">Fanpage Sở KH&CN TP.Hồ Chí Minh</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4">
+                    <h5 class="mb-3">Google Maps</h5>
+                    <div style="width: 100%; height: 150px; background: rgba(255,255,255,0.1); border-radius: 10px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-map-marked-alt" style="font-size: 48px; opacity: 0.5;"></i>
+                    </div>
+                </div>
+            </div>
+
+            <hr style="border-color: rgba(255,255,255,0.2);">
+            <div class="text-center">
+                <p>&copy; 2025 Sở Khoa học và Công nghệ TP.Hồ Chí Minh. All rights reserved.</p>
+            </div>
+        </div>
+     </footer>
+
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+     <script>
+        // Xử lý biểu đồ
+        const processingCtx = document.getElementById('processingChart').getContext('2d');
+        new Chart(processingCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Đã xử lý', 'Đang xử lý', 'Mới tiếp nhận'],
+                datasets: [{
+                    data: [30,30,40],
+                    backgroundColor: [
+                        'rgba(40, 167, 69, 0.8)',
+                        'rgba(255, 193, 7, 0.8)',
+                        'rgba(0, 123, 255, 0.8)'
+                    ],
+                    borderWidth: 0
+                }]
+            },
+            options: {
+                reponsive: true,
+                plugins: {
+                    legend: {
+                        position: 'bottom'
+                    }
+                }
+            }
+        });
+
+        // Biểu đồ phòng
+        const departmentCtx = document.getElementById('departmentChart').getContext('2d');
+        new Chart(departmentCtx, {
+            type: 'bar',
+            data: {
+                labels: ['Phòng Kế hoạch Tổng Hợp', 'Phòng Công Nghệ Thông Tin', 'Phòng Phân Tích Dữ Liệu', 'Phòng Thông Tin R&D', 'Phòng Giao Dịch Công Nghệ', 'Phòng Truyền Thông'],
+                datasets: [{
+                    label: 'Số câu hỏi',
+                    data: [5, 3, 1, 3, 2, 1],
+                    backgroundColor: [
+                        'rgba(0, 123, 255, 0.8)',
+                        'rgba(40, 167, 69, 0.8)',
+                        'rgba(255, 193, 7, 0.8)',
+                        'rgba(220, 53, 69, 0.8)',
+                        'rgba(102, 16, 242, 0.8)',
+                        'rgba(32, 201, 151, 0.8)'
+                    ],
+                    borderWidth: 0,
+                    borderradius: 8
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: {
+                        display: false
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true
+                    }
+                }
+            }
+        });
+
+        // Đánh giá của doanh nghiệp
+        const ratingCtx = document.getElementById('ratingChart').getContext('2d');
+        new Chart(ratingCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Rất tốt (5★)', 'Tốt (4★)', 'Trung bình (3★)', 'Kém (2★)', 'Rất kém (1★)'],
+                datasets: [{
+                    data: [40, 30, 15, 10, 5],
+                    backgroundColor: [
+                        'rgba(0, 123, 255, 0.8)',
+                        'rgba(255, 193, 7, 0.8)',
+                        'rgba(40, 167, 69, 0.8)',
+                        'rgba(102, 16, 242, 0.8)',
+                        'rgba(220, 53, 69, 0.8)'
+                    ],
+                    borderWidth: 0
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: {
+                        position: 'bottom'
+                    }
+                }
+            }
+        });
+
+        // 
+        const counters = document.querySelectorAll('.stat-number');
+        counters.forEach(counter => {
+            const target = parseInt(counter.textContent);
+            let current = 0;
+            const increment = target / 50;
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    counter.textContent = target;
+                    clearInterval(timer);
+                } else {
+                    counter.textContent = Math.floor(current);
+                }
+            }, 30);
+        });
+     </script>
+</body>
+</html>
