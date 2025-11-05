@@ -274,15 +274,16 @@ h1 {
     margin-bottom: 20px;
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
     transition: all 0.3s ease;
-    border-left: 4px solid #667eea;
+    border-left: 4px solid #B3C28A;
 }
 
 .service-card:hover {
     transform: translateX(10px);
-    box-shadow: 0 10px 30px rgba(102, 126, 234, 0.2);
+    /* box-shadow: 0 10px 30px rgba(102, 126, 234, 0.2);     */
+    box-shadow: 0 10px 30px rgba(179, 194, 138, 0.4);
 }
 
-.icon-3d {
+.icon-3d {  
     width: 60px;
     height: 60px;
     /* background: linear-gradient(135deg, #667eea, #764ba2); */
@@ -323,7 +324,10 @@ canvas {
     max-height: 300px;
 }
 
-
+.map-container iframe {
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
 
 @media (max-width: 768px) {
     .header {
